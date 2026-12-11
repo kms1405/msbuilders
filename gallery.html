@@ -1,54 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ta">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Photos and videos from our home construction site.">
-  <title>Our Construction Journey | Gallery</title>
+  <meta name="description" content="MS Build Works கட்டும் வீடுகளின் படங்கள்.">
+  <meta name="theme-color" content="#0f2138">
+  <title>எங்கள் வேலைகள் | MS BUILD WORKS</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2044%2044%22%3E%3Crect%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%2210%22%20fill%3D%22%23ffb71b%22/%3E%3Cpath%20d%3D%22M9%2034V20l13-10%2013%2010v14h-8V24h-10v10z%22%20fill%3D%22%230f2138%22/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@700;800&family=Hind+Madurai:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html"><span class="brand-mark">⌂</span><span>BUILD<span class="brand-accent">WORKS</span><small>OUR CONSTRUCTION JOURNEY</small></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav"><a href="index.html">Home</a><a class="active" href="gallery.html">Gallery</a><a class="nav-cta" href="index.html#contact">Contact us <span>↗</span></a></nav>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#ffb71b"/><path d="M9 34V20l13-10 13 10v14h-8V24h-10v10z" fill="#0f2138"/></svg><span>MS BUILD WORKS<small>வீடு கட்டுமானப் பணிகள்</small></span></a>
+      <button class="menu" aria-label="பட்டியல்" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="index.html">முகப்பு</a>
+        <a href="index.html#services">சேவைகள்</a>
+        <a href="gallery.html" aria-current="page">படங்கள்</a>
+        <a href="index.html#contact">தொடர்பு</a>
+        <a class="btn" href="tel:+919698006031"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h5l2 7-3 2a16 16 0 0 0 7 7l2-3 7 2v5c0 2-2 4-4 4C13 27 5 19 4 8c0-2 2-4 4-4z"/></svg>96980 06031</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="gallery-hero">
-      <div class="section-wrap gallery-hero-content"><p class="eyebrow light">THE STORY IN PICTURES</p><h1>Progress worth<br><span>looking back on.</span></h1><p>Snapshots, site updates and videos — a visual diary of every step towards home.</p><div class="gallery-stats"><div><strong>01</strong><span>OUR BUILD</span></div><div><strong>∞</strong><span>MEMORIES</span></div></div></div>
+    <section class="g-head"><div class="wrap"><h1>எங்கள் வேலையைப் பாருங்கள்</h1><p>படத்தைத் தொட்டால் பெரிதாகப் பார்க்கலாம்.</p></div></section>
+    <div class="gallery wrap">
+      <figure class="tall" style="--r:0.4612">
+        <button type="button"><img src="assets/site-01.jpg" width="738" height="1600" alt="கட்டுமானத் தளத்தில் நடக்கும் பூமி பூஜை"></button>
+        <figcaption>பூமி பூஜையுடன் தொடக்கம்</figcaption>
+      </figure>
+      <figure class="lead" style="--r:1.8267">
+        <button type="button"><img src="assets/site-02.jpg" width="2329" height="1275" alt="தோண்டிய அடித்தளத்தில் நிற்கும் கான்கிரீட் தூண்கள்"></button>
+        <figcaption>அடித்தளத்தில் எழும் தூண்கள்</figcaption>
+      </figure>
+      <figure class="tall" style="--r:0.4612">
+        <button type="button"><img src="assets/site-04.jpg" width="738" height="1600" alt="தூண்கள், மாடி, படிக்கட்டுடன் வீட்டின் முன்புறம்"></button>
+        <figcaption>முன்புறத் தோற்றம்</figcaption>
+      </figure>
+      <span class="break"></span>
+      <figure style="--r:2.1680">
+        <button type="button"><img src="assets/site-05.jpg" width="1600" height="738" alt="சாரத்தில் நின்று மேல்தளச் சுவர் கட்டும் பணியாளர்கள்"></button>
+        <figcaption>மேல்தளத்தில் நடக்கும் வேலை</figcaption>
+      </figure>
+      <figure style="--r:2.1680">
+        <button type="button"><img src="assets/site-03.jpg" width="1600" height="738" alt="மரங்களும் மஞ்சள் பூக்களும் சூழ்ந்த இரண்டு தள வீடு"></button>
+        <figcaption>சூழல் தோற்றம்</figcaption>
+      </figure>
+    </div>
+
+    <section class="section contact">
+      <div class="wrap">
+        <div><h2>உங்கள் வீடும் இங்கே இடம்பெறட்டும்</h2><p>புதிய வீடு கட்டுவது பற்றி இன்றே பேசுங்கள்.</p><a class="phone" href="tel:+919698006031">+91 96980 06031</a></div>
+      </div>
     </section>
 
-    <section class="section-wrap gallery-main">
-      <div class="section-heading gallery-heading"><div><p class="eyebrow">SITE PHOTOGRAPHS</p><h2>Moments on site.</h2></div><p class="muted">Replace the sample image tiles with your own construction photos. Keep the filenames listed below to make updating easy.</p></div>
-      <div class="filter-row" role="group" aria-label="Filter gallery photos">
-        <button class="filter-button active" data-filter="all">All photos</button><button class="filter-button" data-filter="planning">Planning</button><button class="filter-button" data-filter="foundation">Foundation</button><button class="filter-button" data-filter="structure">Structure</button><button class="filter-button" data-filter="progress">Progress</button>
-      </div>
-      <div class="photo-grid">
-        <figure class="photo-card photo-large" data-category="planning"><img src="assets/site-01.jpg" alt="Construction site planning" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-placeholder"><span>01</span><strong>Planning the dream</strong><small>Add: assets/site-01.jpg</small></div><figcaption><span>01 / PLANNING</span><strong>The beginning</strong></figcaption></figure>
-        <figure class="photo-card" data-category="foundation"><img src="assets/site-02.jpg" alt="Foundation work" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-placeholder"><span>02</span><strong>Building the base</strong><small>Add: assets/site-02.jpg</small></div><figcaption><span>02 / FOUNDATION</span><strong>Strong from below</strong></figcaption></figure>
-        <figure class="photo-card" data-category="foundation"><img src="assets/site-03.jpg" alt="Footing and foundation progress" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-placeholder"><span>03</span><strong>Foundation progress</strong><small>Add: assets/site-03.jpg</small></div><figcaption><span>03 / FOUNDATION</span><strong>Taking shape</strong></figcaption></figure>
-        <figure class="photo-card" data-category="structure"><img src="assets/site-04.jpg" alt="Columns and structural work" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-placeholder"><span>04</span><strong>Rising structure</strong><small>Add: assets/site-04.jpg</small></div><figcaption><span>04 / STRUCTURE</span><strong>Upward and onward</strong></figcaption></figure>
-        <figure class="photo-card" data-category="progress"><img src="assets/site-05.jpg" alt="Construction progress" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-placeholder"><span>05</span><strong>Site progress</strong><small>Add: assets/site-05.jpg</small></div><figcaption><span>05 / PROGRESS</span><strong>One step at a time</strong></figcaption></figure>
-        <figure class="photo-card" data-category="progress"><img src="assets/site-06.jpg" alt="Latest construction update" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-placeholder"><span>06</span><strong>Latest update</strong><small>Add: assets/site-06.jpg</small></div><figcaption><span>06 / PROGRESS</span><strong>More to come</strong></figcaption></figure>
-      </div>
-    </section>
-
-    <section class="video-section">
-      <div class="section-wrap">
-        <div class="section-heading"><div><p class="eyebrow light">WATCH THE JOURNEY</p><h2>More than a photograph.</h2></div><p class="video-intro">Play our construction updates and relive the progress in motion.</p></div>
-        <div class="video-grid">
-          <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID_1" title="Construction site video 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="video-placeholder"><span>▶</span><strong>Construction update 01</strong><small>Replace VIDEO_ID_1 in gallery.html</small></div></div><div class="video-meta"><span>VIDEO 01</span><h3>Site update</h3></div></article>
-          <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID_2" title="Construction site video 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="video-placeholder"><span>▶</span><strong>Construction update 02</strong><small>Replace VIDEO_ID_2 in gallery.html</small></div></div><div class="video-meta"><span>VIDEO 02</span><h3>Progress in motion</h3></div></article>
-        </div>
-        <p class="video-help">To add a YouTube video, copy the ID from its URL. For example, in <code>youtube.com/watch?v=AbCd1234</code>, the video ID is <code>AbCd1234</code>. Replace VIDEO_ID_1 or VIDEO_ID_2 in the iframe URL.</p>
-      </div>
-    </section>
+    <dialog class="box" aria-label="பெரிய படம்">
+      <img alt="">
+      <p aria-live="polite"></p>
+      <button class="prev" type="button" aria-label="முந்தைய படம்">‹</button>
+      <button class="next" type="button" aria-label="அடுத்த படம்">›</button>
+      <button class="close" type="button" aria-label="மூடு">✕</button>
+    </dialog>
   </main>
-  <footer class="footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">⌂</span><span>BUILD<span class="brand-accent">WORKS</span><small>OUR CONSTRUCTION JOURNEY</small></span></a><p>Made with care, one brick at a time.</p><span>© <span id="year"></span> Our Construction Journey</span></footer>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#ffb71b"/><path d="M9 34V20l13-10 13 10v14h-8V24h-10v10z" fill="#0f2138"/></svg><span>MS BUILD WORKS<small>வீடு கட்டுமானப் பணிகள்</small></span></a>
+      <span>வேதாரண்யம், தமிழ்நாடு</span>
+      <span>© <span id="year">2026</span> MS Build Works</span>
+    </div>
+  </footer>
+  <div class="callbar"><a class="btn" href="tel:+919698006031"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h5l2 7-3 2a16 16 0 0 0 7 7l2-3 7 2v5c0 2-2 4-4 4C13 27 5 19 4 8c0-2 2-4 4-4z"/></svg>இப்போதே அழைக்கவும்</a></div>
   <script src="script.js"></script>
 </body>
 </html>
